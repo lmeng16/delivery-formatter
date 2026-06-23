@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/catalog.ts","./src/engine.ts","./src/main.tsx","./src/sampledata.ts","./src/schema.ts","./src/types.ts","./src/components/schematree.tsx","./src/components/transformerconfig.tsx","./src/components/transformerpicker.tsx"],"version":"5.9.3"}
